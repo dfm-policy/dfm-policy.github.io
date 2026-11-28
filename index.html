@@ -33,7 +33,19 @@ header.hero{padding:68px 0 0;text-align:center}
 background:#fbe9df;border-radius:999px;padding:5px 14px;margin-bottom:22px}
 h1{font-size:clamp(34px,5.2vw,56px);line-height:1.12;font-weight:700;margin:0 auto 8px;letter-spacing:-.015em}
 .subtitle{font-family:"Poppins",sans-serif;font-size:clamp(20px,2.6vw,28px);font-weight:500;color:var(--accent);margin:0 0 18px}
-.authors{font-size:19px;color:var(--muted);margin-bottom:24px}
+.authors{font-size:18px;color:var(--ink);line-height:2;margin:26px auto 24px}
+.author-list{max-width:860px;margin:0 auto}
+.authors .author{display:inline-block;margin:0 .5em;white-space:nowrap}
+.author a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid rgba(223,116,69,.45);padding-bottom:1px}
+.author a:hover,.author a:focus-visible{color:var(--accent-ink);border-color:var(--accent)}
+.author sup{font-size:.62em;color:var(--muted);margin-left:1px}
+.affiliations{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px 44px;margin:22px 12px 12px}
+.affiliations span{position:relative;display:inline-flex;align-items:center;max-width:100%}
+.affiliations img{display:block;width:auto;max-width:100%;height:auto}
+.affiliations .logo-skild{width:141px}
+.affiliations .logo-cmu{width:293px}
+.affiliations sup{position:absolute;top:-4px;right:-12px;font-size:12px;color:var(--muted);line-height:1}
+.author-note{font-size:14px;margin-top:6px}
 .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;background:var(--ink);color:#fff;
 text-decoration:none;font-size:15px;font-weight:500}
@@ -88,10 +100,23 @@ footer{margin-top:72px;padding:28px 0 40px;border-top:1px solid var(--line);colo
 
 <header class="hero">
   <div class="wrap">
-    <div class="eyebrow">Anonymous submission &middot; under review</div>
+    <!-- <div class="eyebrow">Under review</div> -->
     <h1>Discrete Flow Matching Policy</h1>
     <p class="subtitle">Learning to Act in Discrete Space</p>
-    <div class="authors">Anonymous Authors</div>
+    <div class="authors">
+      <div class="author-list">
+        <span class="author"><a href="https://tenhearts.github.io/" target="_blank" rel="noopener">Kexin Shi</a><sup>1,2,*</sup></span>
+        <span class="author"><a href="https://savinasun.github.io/" target="_blank" rel="noopener">Shangwen Sun</a><sup>1,*</sup></span>
+        <span class="author"><a href="https://jiachenzhu.github.io/" target="_blank" rel="noopener">Jiachen Zhu</a><sup>1</sup></span>
+        <span class="author"><a href="https://shikharbahl.github.io/" target="_blank" rel="noopener">Shikhar Bahl</a><sup>1</sup></span>
+        <span class="author"><a href="https://deepakpathak.com/" target="_blank" rel="noopener">Deepak Pathak</a><sup>1,2</sup></span>
+      </div>
+      <div class="affiliations">
+        <span><img class="logo-skild" src="static/dfmp/logos/skild-ai.png" alt="Skild AI"><sup>1</sup></span>
+        <span><img class="logo-cmu" src="static/dfmp/logos/cmu.png" alt="Carnegie Mellon University"><sup>2</sup></span>
+      </div>
+      <div class="author-note">* Equal contribution</div>
+    </div>
     <div class="btns">
       <a class="btn" href="./static/dfmp/paper.pdf" target="_blank" rel="noopener"><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z'/><path d='M14 3v6h6'/></svg> Paper</a>
       <span class="btn off" title="Coming soon"><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='m16 18 6-6-6-6M8 6l-6 6 6 6'/></svg> Code (coming soon)</span>
